@@ -1,0 +1,18 @@
+{
+  "watch_dir": ".",
+  "extensions": [".go", ".mod"],
+  "ignore": [".git", "vendor", "tmp", "*.test"],
+  "format": true,
+  "build": true,
+  "test": false,
+  "install": false,
+  "delay": 1000000000,
+  "verbose": false,
+  "no_colors": false,
+  "queue": [
+    {
+      "name": "Example Queue Command",
+      "command": ["echo", "Running from queue!"]
+    }
+  ]
+}

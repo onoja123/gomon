@@ -1,0 +1,31 @@
+# Build outputs
+gomon                    # The compiled binary
+*.exe                    # Windows binaries
+*.test                   # Test binaries
+*.out                    # Output files
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependency directories
+vendor/
+
+# Test coverage
+coverage.txt
+*.coverprofile
+
+# Local config files (not examples)
+.gomonrc
+.gomonrc.json
+.gomonrc.yaml
+.gomonrc.yml
+
+# Temporary files
+tmp/
+temp/
+*.tmp

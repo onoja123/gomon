@@ -1,0 +1,31 @@
+# gomon configuration file example
+watch_dir: .
+extensions:
+  - .go
+  - .mod
+ignore:
+  - .git
+  - vendor
+  - tmp
+  - "*.test"
+
+# Actions
+format: true
+build: true
+test: false
+install: false
+
+# Settings
+delay: 1s
+verbose: false
+no_colors: false
+
+# Optional: Command queue
+queue:
+  - name: Generate code
+    command: [go, generate, ./...]
+  - name: Run linter
+    command: [golangci-lint, run, --fast]
+
+# Optional: Custom command to run after actions
+# command: [go, run, main.go]
